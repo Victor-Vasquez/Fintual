@@ -1,0 +1,7 @@
+Construye una clase simple llamada Portfolio que tenga una colección de acciones (Stocks). 
+Supón que cada Stock tiene un método llamado “Current Price” que devuelve el último precio disponible. 
+Además, la clase Portfolio debe tener una colección de acciones “asignadas” (allocated) que represente la distribución objetivo del portafolio,
+es decir, la proporción que se desea tener en cada acción (por ejemplo: 40% META, 60% APPL). 
+Implementa un método de rebalanceo del portafolio (rebalance) para determinar qué acciones deben venderse y 
+cuáles deben comprarse con el fin de mantener el portafolio balanceado según las asignaciones establecidas. 
+Agrega documentación o comentarios que permitan entender tu proceso de razonamiento y la solución.
